@@ -10,7 +10,7 @@ For questions, please contact one of the hosts:
 
 * Liwei Ji (jiliwei.phys@gmail.com)
 
-* Ending Zhou (enping.zhou@aei.mpg.de)
+* Enping Zhou (enping.zhou@aei.mpg.de)
 
 ## Schedule
 
