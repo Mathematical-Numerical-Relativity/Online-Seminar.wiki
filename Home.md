@@ -5,7 +5,7 @@ We are a broad audience of (interested!) physicists and mathematicians, with a f
 The seminar would be about an hour including questions.
 
 * We meet every second Thursday of the month at 21:00 Beijing / 13:00 Lisbon / 08:00 NYC (please check the reminder email in case there is a time change) here:
-https://rit.zoom.us/j/98264479816
+https://rit.zoom.us/j/98264479816?pwd=Lzg4TVlkUXpLbWNCWXBlZi9pTnpKUT09
 
 * Please [subscribe to out mailing list](https://groups.google.com/u/1/g/online-seminar-in-mathematical-numerical-relativity) (or send an email to online-seminar-in-mathematical-numerical-relativity+subscribe@googlegroups.com to subscribe) for a monthly reminder.
 
