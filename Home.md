@@ -35,6 +35,6 @@ For questions, please contact one of the hosts:
 | Sep 13, 2022 | Yinhua Xia | Structure preserving arbitrary Lagrangian-Eulerian discontinuous Galerkin methods for conservation laws and applications
 | |
 | Feb 09, 2023 | Zhao Peng | Trapped surface formation for the Einstein-Scalar system
-| Mar 02, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity: Beyond spherical symmetry
-| Apr 06, 2023 | TBD |
-| May 04, 2023 | Jay Kalinani |
+| Mar 09, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity: Beyond spherical symmetry
+| Apr 13, 2023 | TBD |
+| May 11, 2023 | Jay Kalinani |
