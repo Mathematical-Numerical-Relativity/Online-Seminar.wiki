@@ -37,7 +37,7 @@ For questions, please contact one of the hosts:
 | Jul 13, 2022 | Zach Etiene | Next-Generation Black Hole and Neutron Star Collision Simulations |
 | Sep 13, 2022 | Yinhua Xia | Structure preserving arbitrary Lagrangian-Eulerian discontinuous<br /> Galerkin methods for conservation laws and applications |
 | |
-| Feb 09, 2023 | Zhao Peng | Trapped surface formation for the Einstein-Scalar system |
-| Mar 09, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity:<br /> Beyond spherical symmetry |
-| Apr 13, 2023 | TBD | |
-| May 11, 2023 | Jay Kalinani | |
+| Feb 09 2023 | Zhao Peng | Trapped surface formation for the Einstein-Scalar system |
+| Mar 09 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity:<br /> Beyond spherical symmetry |
+| Apr 13 2023 | TBD | |
+| May 11 2023 | Jay Kalinani | |
