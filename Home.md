@@ -14,27 +14,27 @@ For questions, please contact one of the hosts:
 
 ## Schedule
 
-| Date      | Speaker       |
-| --------- | ------------- |
+| Date         | Speaker       | Title |
+| ------------ | ------------- | ----- |
 | Apr 15, 2021 | Huangxin Chen |
-| May 17, 2021 | Milton Ruiz |
-| Jun 16, 2021 | Lap-Ming Lin |
-| Jul 08, 2021 | Hans Lindblad |
-| Jul 14, 2021 | Edgar Gasperin |
-| Sep 15, 2021 | Enping Zhou |
-| Oct 13, 2021 | Xinliang An |
-| Nov 17, 2021 | David Garfinkle |
+| May 17, 2021 | Milton Ruiz | Papaloizou-Pringle Instability in spinning BH + self-gravitating disk systems: Multimessenger astronomy sources
+| Jun 16, 2021 | Lap-Ming Lin | Applications of the multigrid method in numerical relativity
+| Jul 08, 2021 | Hans Lindblad | Global Existence and Scattering for Einstein's equations and related equations satisfying the weak null condition
+| Jul 14, 2021 | Edgar Gasperin | The Weak Null Condition and the DF-Hyperboloidal approach in free evolution schemes in Numerical Relativity
+| Sep 15, 2021 | Enping Zhou | Threshold mass of prompt collapse for binary quark star mergers
+| Oct 13, 2021 | Xinliang An | Anisotropic Dynamical Horizons Arising in Gravitational Collapse
+| Nov 17, 2021 | David Garfinkle | numerical simulations of spacetime singularities
 | |
-| Jan 19, 2022 | Liwei Ji |
-| Feb 17, 2022 | Du Jie |
-| Mar 22, 2022 | Nils Deppe |
-| Apr 20, 2022 | Michael Dumbser |
-| May 11, 2022 | Zhongshan An |
-| Jun 22, 2022 | Soumya Mohanty |
-| Jul 13, 2022 | Zach Etiene |
-| Sep 13, 2022 | Yinhua Xia |
+| Jan 19, 2022 | Liwei Ji | Toward moving puncture simulations with the GHG system
+| Feb 17, 2022 | Du Jie | High order bound preserving discontinuous Galerkin methods for compressible multi-species flow with chemical reactions
+| Mar 22, 2022 | Nils Deppe | Seeing In Detail: High-order discontinuous Galerkin-finite-difference hybrid methods for numerical relativity
+| Apr 20, 2022 | Michael Dumbser | New mathematical models and numerical algorithms for Newtonian and general relativistic continuum physics
+| May 11, 2022 | Zhongshan An | Geometric boundary conditions for the vacuum Einstein equations and quasi-local mass
+| Jun 22, 2022 | Soumya Mohanty | Gravitational Wave Data Analysis Challenges: Applications of a nature inspired metaheuristic
+| Jul 13, 2022 | Zach Etiene | Next-Generation Black Hole and Neutron Star Collision Simulations
+| Sep 13, 2022 | Yinhua Xia | Structure preserving arbitrary Lagrangian-Eulerian discontinuous Galerkin methods for conservation laws and applications
 | |
-| Feb 09, 2023 | Zhao Peng |
-| Mar 02, 2023 | Isabel Suarez Fernandez |
+| Feb 09, 2023 | Zhao Peng | Trapped surface formation for the Einstein-Scalar system
+| Mar 02, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity: Beyond spherical symmetry
 | Apr 06, 2023 | TBD |
 | May 04, 2023 | Jay Kalinani |
