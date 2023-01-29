@@ -4,7 +4,7 @@ This monthly seminar is sponsored by the Morningside Center of Mathematics (CAS)
 We are a broad audience of (interested!) physicists and mathematicians, with a fair number of students, so a broad introduction would be appreciated.
 The seminar would be about an hour including questions.
 
-* We meet every first Thursday of the month at 21:00 Beijing / 13:00 Lisbon / 08:00 NYC (please check the reminder email in case there is a time change) here:
+* We meet every second Thursday of the month at 21:00 Beijing / 13:00 Lisbon / 08:00 NYC (please check the reminder email in case there is a time change) here:
 https://rit.zoom.us/j/98264479816?pwd=Lzg4TVlkUXpLbWNCWXBlZi9pTnpKUT09
 
 * Please [subscribe to out mailing list](https://groups.google.com/u/1/g/online-seminar-in-mathematical-numerical-relativity) (or send an email to online-seminar-in-mathematical-numerical-relativity+subscribe@googlegroups.com to subscribe) for a monthly reminder.
@@ -38,6 +38,6 @@ For questions, please contact one of the hosts:
 | Sep 13, 2022 | Yinhua Xia      | Structure preserving arbitrary Lagrangian-Eulerian discontinuous Galerkin methods for conservation laws and applications |
 | |
 | Feb 09, 2023 | Zhao Peng       | Trapped surface formation for the Einstein-Scalar system |
-| Mar 02, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity: Beyond spherical symmetry |
-| Apr 06, 2023 | TBD | |
-| May 04, 2023 | Jay Kalinani    | |
+| Mar 09, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity: Beyond spherical symmetry |
+| Apr 13, 2023 | TBD | |
+| May 11, 2023 | Jay Kalinani    | |
