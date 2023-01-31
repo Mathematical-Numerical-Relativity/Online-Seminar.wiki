@@ -41,3 +41,7 @@ For questions, please contact one of the hosts:
 | Mar 09, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity: Beyond spherical symmetry |
 | Apr 13, 2023 | TBD | |
 | May 11, 2023 | Jay Kalinani    | |
+
+## Other Interesting Online Seminars
+
+* https://github.com/sxs-collaboration/nr-community-call/wiki
