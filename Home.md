@@ -40,7 +40,7 @@ For questions, please contact one of the hosts:
 | Feb 09, 2023 | Zhao Peng       | Trapped surface formation for the Einstein-Scalar system |
 | Mar 09, 2023 | Isabel Suarez Fernandez | Critical phenomena in general relativity: Beyond spherical symmetry |
 | Apr 13, 2023 | Tim Dietrich    | Simulating Binary Neutron Star Mergers: Implications for Multi-messenger Astronomy and Dark Matter Searches |
-| May 11, 2023 | Jay Kalinani    | |
+| May 11, 2023 | Jay Kalinani    | Binary Neutron Star Merger Simulations: Long-Lived Remnants, Short Gamma-Ray Bursts & Kilonovae |
 
 ## Other Interesting Online Seminars
 
