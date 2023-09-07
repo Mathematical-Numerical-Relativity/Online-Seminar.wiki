@@ -4,7 +4,7 @@ This monthly seminar is sponsored by the Morningside Center of Mathematics (CAS)
 We are a broad audience of (interested!) physicists and mathematicians, with a fair number of students, so a broad introduction would be appreciated.
 The seminar would be about an hour including questions.
 
-* We meet every second Thursday of the month at 21:00 Beijing / 13:00 Lisbon / 09:00 NYC (**please check the reminder email in case there is a time change**) here:
+* We meet every last Tuesday of the month at 21:00 Beijing / 13:00 Lisbon / 09:00 NYC (**please check the reminder email in case there is a time change**) here:
 https://rit.zoom.us/j/98264479816?pwd=Lzg4TVlkUXpLbWNCWXBlZi9pTnpKUT09
 
 * Please [subscribe to our mailing list](https://groups.google.com/u/1/g/online-seminar-in-mathematical-numerical-relativity) (or send an email to online-seminar-in-mathematical-numerical-relativity+subscribe@googlegroups.com to subscribe) for a monthly reminder.
@@ -42,7 +42,7 @@ For questions, please contact one of the hosts:
 | Apr 13, 2023 | Tim Dietrich    | Simulating Binary Neutron Star Mergers: Implications for Multi-messenger Astronomy and Dark Matter Searches |
 | May 11, 2023 | Jay Kalinani    | Binary Neutron Star Merger Simulations: Long-Lived Remnants, Short Gamma-Ray Bursts & Kilonovae |
 | Jun 08, 2023 | Milinda Fernando| Dendro_GR : Massively parallel simulations of binary black hole intermediate mass-ratio inspirals |
-| Sep 14, 2023 | Xiaoyi Xie      | |
+| Sep 26, 2023 | Xiaoyi Xie      | |
 
 ## Other Interesting Online Seminars
 
