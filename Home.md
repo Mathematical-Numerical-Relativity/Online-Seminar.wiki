@@ -43,6 +43,8 @@ For questions, please contact one of the hosts:
 | May 11, 2023 | Jay Kalinani    | Binary Neutron Star Merger Simulations: Long-Lived Remnants, Short Gamma-Ray Bursts & Kilonovae |
 | Jun 08, 2023 | Milinda Fernando| Dendro_GR : Massively parallel simulations of binary black hole intermediate mass-ratio inspirals |
 | Sep 26, 2023 | Xiaoyi Xie      | Bridging the Outflow from the Black Hole Scale to its Long-term Electromagnetic Observables: A Study using a Moving-Mesh General Relativistic Hydrodynamics Code with HLLC Riemann Solver |
+| Oct 31, 2023 |  |  |
+| Nov 28, 2023 | Gray Reid |
 
 ## Other Interesting Online Seminars
 
