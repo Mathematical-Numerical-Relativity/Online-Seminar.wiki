@@ -44,7 +44,8 @@ For questions, please contact one of the hosts:
 | Jun 08, 2023 | Milinda Fernando| Dendro_GR : Massively parallel simulations of binary black hole intermediate mass-ratio inspirals |
 | Sep 26, 2023 | Xiaoyi Xie      | Bridging the Outflow from the Black Hole Scale to its Long-term Electromagnetic Observables: A Study using a Moving-Mesh General Relativistic Hydrodynamics Code with HLLC Riemann Solver |
 | Oct 31, 2023 |  |  |
-| Nov 28, 2023 | Gray Reid |
+| Nov 28, 2023 | Gray Reid | |
+| Dec 26, 2023 | Kenneth Chen | |
 
 ## Other Interesting Online Seminars
 
