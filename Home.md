@@ -46,7 +46,10 @@ For questions, please contact one of the hosts:
 | Oct 31, 2023 |  |  |
 | Nov 28, 2023 | Gray Reid | |
 | Dec 26, 2023 | Kenneth Chen | |
-| Jan 30, 2023 | Xuefeng Feng | |
+| Jan 30, 2024 | Xuefeng Feng | |
+| Feb 27, 2024 | Shuanglin Huang |  |
+| Mar 26, 2024 | Maitraya Bhattacharyya |  |
+| Apr 30, 2024 |  |  |
 
 ## Other Interesting Online Seminars
 
