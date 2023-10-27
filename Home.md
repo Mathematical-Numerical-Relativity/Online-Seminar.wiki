@@ -50,6 +50,8 @@ For questions, please contact one of the hosts:
 | Feb 27, 2024 | Shuanglin Huang |  |
 | Mar 26, 2024 | Maitraya Bhattacharyya |  |
 | Apr 30, 2024 |  |  |
+| May 28, 2024 |  |  |
+| Jun 25, 2024 |  |  |
 
 ## Other Interesting Online Seminars
 
