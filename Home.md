@@ -4,7 +4,7 @@ This monthly seminar is sponsored by the Morningside Center of Mathematics (CAS)
 We are a broad audience of (interested!) physicists and mathematicians, with a fair number of students, so a broad introduction would be appreciated.
 The seminar would be about an hour including questions.
 
-* We meet every last Tuesday of the month at 21:00 Beijing / 13:00 Lisbon / 09:00 NYC (**please check the reminder email in case there is a time change**) here:
+* We meet every last Tuesday of the month at 21:00 Beijing / 13:00 Lisbon / 08:00 NYC (**please check the reminder email in case there is a time change**) here:
 https://rit.zoom.us/j/98264479816?pwd=Lzg4TVlkUXpLbWNCWXBlZi9pTnpKUT09
 
 * Please [subscribe to our mailing list](https://groups.google.com/u/1/g/online-seminar-in-mathematical-numerical-relativity) (or send an email to online-seminar-in-mathematical-numerical-relativity+subscribe@googlegroups.com to subscribe) for a monthly reminder.
@@ -44,7 +44,7 @@ For questions, please contact one of the hosts:
 | Jun 08, 2023 | Milinda Fernando| Dendro_GR : Massively parallel simulations of binary black hole intermediate mass-ratio inspirals |
 | Sep 26, 2023 | Xiaoyi Xie      | Bridging the Outflow from the Black Hole Scale to its Long-term Electromagnetic Observables: A Study using a Moving-Mesh General Relativistic Hydrodynamics Code with HLLC Riemann Solver |
 | Oct 31, 2023 |  |  |
-| Nov 28, 2023 | Gray Reid | |
+| Nov 28, 2023 | Gray Reid | Universality in the Critical Collapse of the Einstein-Maxwell System |
 | Dec 26, 2023 | Kenneth Chen | |
 | Jan 30, 2023 | Xuefeng Feng | |
 
