@@ -45,11 +45,11 @@ For questions, please contact one of the hosts:
 | Sep 26, 2023 | Xiaoyi Xie      | Bridging the Outflow from the Black Hole Scale to its Long-term Electromagnetic Observables: A Study using a Moving-Mesh General Relativistic Hydrodynamics Code with HLLC Riemann Solver |
 | Oct 31, 2023 |  |  |
 | Nov 28, 2023 | Gray Reid | Universality in the Critical Collapse of the Einstein-Maxwell System |
-| Dec 26, 2023 | Kenneth Chen | |
+| Dec 26, 2023 |  | |
 | Jan 30, 2024 | Xuefeng Feng | |
 | Feb 27, 2024 | Shuanglin Huang |  |
 | Mar 26, 2024 | Maitraya Bhattacharyya |  |
-| Apr 30, 2024 |  |  |
+| Apr 30, 2024 | Kenneth Chen |  |
 | May 28, 2024 |  |  |
 | Jun 25, 2024 |  |  |
 
