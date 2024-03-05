@@ -44,8 +44,8 @@ For questions, please contact one of the hosts:
 | Jun 08, 2023 | Milinda Fernando| Dendro_GR : Massively parallel simulations of binary black hole intermediate mass-ratio inspirals |
 | Sep 26, 2023 | Xiaoyi Xie      | Bridging the Outflow from the Black Hole Scale to its Long-term Electromagnetic Observables: A Study using a Moving-Mesh General Relativistic Hydrodynamics Code with HLLC Riemann Solver |
 | Nov 28, 2023 | Gray Reid | Universality in the Critical Collapse of the Einstein-Maxwell System |
-| Jan 30, 2024 | Xuefeng Feng | |
-| Feb 27, 2024 | Shuanglin Huang |  |
+| Jan 30, 2024 | Xuefeng Feng | Geometric Inequality for Axisymmetric Black Holes With Angular Momentum |
+| Mar 05, 2024 | Shuanglin Huang | Constructing initial data for black holes using a new geometric definition of angular velocity |
 | Mar 26, 2024 | Maitraya Bhattacharyya |  |
 | Apr 30, 2024 | Kenneth Chen |  |
 | May 28, 2024 |  |  |
