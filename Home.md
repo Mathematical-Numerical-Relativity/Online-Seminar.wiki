@@ -48,7 +48,7 @@ For questions, please contact one of the hosts:
 | Mar 05, 2024 | Shuanglin Huang | Constructing initial data for black holes using a new geometric definition of angular velocity |
 | Mar 26, 2024 | Maitraya Bhattacharyya |  |
 | Apr 30, 2024 | Kenneth Chen |  |
-| May 28, 2024 |  |  |
+| May 28, 2024 | Hon Ka HUI |  |
 | Jun 25, 2024 |  |  |
 
 ## Other Interesting Online Seminars
