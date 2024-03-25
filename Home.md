@@ -46,7 +46,7 @@ For questions, please contact one of the hosts:
 | Nov 28, 2023 | Gray Reid | Universality in the Critical Collapse of the Einstein-Maxwell System |
 | Jan 30, 2024 | Xuefeng Feng | Geometric Inequality for Axisymmetric Black Holes With Angular Momentum |
 | Mar 05, 2024 | Shuanglin Huang | Constructing initial data for black holes using a new geometric definition of angular velocity |
-| Mar 26, 2024 | Maitraya Bhattacharyya |  |
+| Apr 09, 2024 | Maitraya Bhattacharyya |  |
 | Apr 30, 2024 | Kenneth Chen |  |
 | May 28, 2024 | Hon Ka HUI |  |
 | Jun 25, 2024 |  |  |
