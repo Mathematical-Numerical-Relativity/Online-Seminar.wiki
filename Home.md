@@ -4,7 +4,7 @@ This monthly seminar is sponsored by the Morningside Center of Mathematics (CAS)
 We are a broad audience of (interested!) physicists and mathematicians, with a fair number of students, so a broad introduction would be appreciated.
 The seminar would be about an hour including questions.
 
-* We meet every last Tuesday of the month at 21:00 Beijing / 13:00 Lisbon / 08:00 NYC (**please check the reminder email in case there is a time change**) here:
+* We meet every last Tuesday of the month at 21:00 Beijing / 14:00 Lisbon / 09:00 NYC (**please check the reminder email in case there is a time change**) here:
 https://rit.zoom.us/j/98264479816?pwd=Lzg4TVlkUXpLbWNCWXBlZi9pTnpKUT09
 
 * Please [subscribe to our mailing list](https://groups.google.com/u/1/g/online-seminar-in-mathematical-numerical-relativity) (or send an email to online-seminar-in-mathematical-numerical-relativity+subscribe@googlegroups.com to subscribe) for a monthly reminder.
@@ -46,10 +46,10 @@ For questions, please contact one of the hosts:
 | Nov 28, 2023 | Gray Reid | Universality in the Critical Collapse of the Einstein-Maxwell System |
 | Jan 30, 2024 | Xuefeng Feng | Geometric Inequality for Axisymmetric Black Holes With Angular Momentum |
 | Mar 05, 2024 | Shuanglin Huang | Constructing initial data for black holes using a new geometric definition of angular velocity |
-| Mar 26, 2024 | Maitraya Bhattacharyya |  |
-| Apr 30, 2024 | Kenneth Chen |  |
+| Apr 30, 2024 | Kenneth Chen | General relativistic simulations of quark stars: oscillation, collapse, merge |
 | May 28, 2024 | Hon Ka HUI |  |
-| Jun 25, 2024 |  |  |
+| Jun 25, 2024 | Alan Tsz-Lok Lam |  |
+| Jul 30, 2024 | Hao-Jui Kuan | |
 
 ## Other Interesting Online Seminars
 
