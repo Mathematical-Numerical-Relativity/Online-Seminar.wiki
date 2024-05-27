@@ -47,9 +47,9 @@ For questions, please contact one of the hosts:
 | Jan 30, 2024 | Xuefeng Feng | Geometric Inequality for Axisymmetric Black Holes With Angular Momentum |
 | Mar 05, 2024 | Shuanglin Huang | Constructing initial data for black holes using a new geometric definition of angular velocity |
 | Apr 30, 2024 | Kenneth Chen | General relativistic simulations of quark stars: oscillation, collapse, merge |
-| May 28, 2024 | Hon Ka HUI |  |
-| Jun 25, 2024 | Alan Tsz-Lok Lam |  |
-| Jul 30, 2024 | Hao-Jui Kuan | |
+| May 28, 2024 | Hon Ka HUI | Finding Apparent Horizons with Multigrid Methods |
+| Jun 13, 2024 | Hao-Jui Kuan | |
+| Jul 11, 2024 | Alan Tsz-Lok Lam |  |
 
 ## Other Interesting Online Seminars
 
