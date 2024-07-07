@@ -49,7 +49,7 @@ For questions, please contact one of the hosts:
 | Apr 30, 2024 | Kenneth Chen | General relativistic simulations of quark stars: oscillation, collapse, merge |
 | May 28, 2024 | Hon Ka HUI | Finding Apparent Horizons with Multigrid Methods |
 | Jun 20, 2024 | Alan Tsz-Lok Lam | Binary neutron star mergers in massive scalar-tensor theory |
-| Jul 11, 2024 | Hao-Jui Kuan | |
+| Jul 11, 2024 | Hao-Jui Kuan | Imprints of matter and scalar effects on waveforms of binary neutron star mergers |
 
 ## Other Interesting Online Seminars
 
