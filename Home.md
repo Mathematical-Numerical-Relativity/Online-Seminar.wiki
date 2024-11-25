@@ -50,7 +50,7 @@ For questions, please contact one of the hosts:
 | May 28, 2024 | Hon Ka HUI | Finding Apparent Horizons with Multigrid Methods |
 | Jun 20, 2024 | Alan Tsz-Lok Lam | Binary neutron star mergers in massive scalar-tensor theory |
 | Jul 11, 2024 | Hao-Jui Kuan | Imprints of matter and scalar effects on waveforms of binary neutron star mergers |
-| Nov 26, 2024 | William Gregory Cook | |
+| Nov 26, 2024 | William Gregory Cook | Magnetic field configurations in Binary Neutron star Mergers |
 
 ## Other Interesting Online Seminars
 
